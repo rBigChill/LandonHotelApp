@@ -1,0 +1,16 @@
+# General
+.git
+.idea
+.vscode
+target
+node_modules
+**/node_modules
+**/.angular/cache
+**/.cache
+*.log
+
+# OS/editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+

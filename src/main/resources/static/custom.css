@@ -1,0 +1,30 @@
+/* Simple styling for welcome and presentation messages injected into the page */
+#welcome-banner {
+  width: 100%;
+  background: #0e6d7b;
+  color: #d4f3f7;
+  padding: 8px 12px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#presentation-banner {
+  max-width: 900px;
+  margin: 20px auto;
+  text-align: center;
+  color: #1a6173;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#presentation-banner h3 {
+  margin: 0 0 8px 0;
+  color: #1a6173;
+}
+
+#presentation-banner .times {
+  font-weight: bold;
+}
+
